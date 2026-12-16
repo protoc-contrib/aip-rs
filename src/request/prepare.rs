@@ -279,7 +279,7 @@ mod tests {
         }
         let error: ConnectError = serde_json::from_slice(&body).expect("an error");
         let field = error
-            .detail::<buffa_protos::google::rpc::BadRequest>()
+            .detail::<connectrpc_types::google::rpc::BadRequest>()
             .and_then(|request| request.field_violations.first().map(|v| v.field.clone()))
             .unwrap_or_default();
         Err((error.message.unwrap_or_default(), field))
