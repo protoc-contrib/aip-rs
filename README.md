@@ -293,11 +293,8 @@ generated code reads `aip::ResourceName`:
 aip = { package = "aip-rs", git = "https://github.com/protoc-contrib/aip-rs", tag = "v0.12.1" } # x-release-please-version
 ```
 
-Releases from 0.8.0 are git tags, not crates.io versions: the interceptor's
-`google.rpc.BadRequest` comes from [buffa-protos], which is not published, and
-crates.io takes no git dependency. 0.7.0 and earlier stay on crates.io.
-
-[buffa-protos]: https://github.com/protoc-contrib/buffa-protos
+Releases from 0.8.0 are git tags, not crates.io versions. 0.7.0 and earlier
+stay on crates.io.
 
 The minimum supported Rust version is 1.85, the first with edition 2024.
 
