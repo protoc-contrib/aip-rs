@@ -41,12 +41,12 @@ use std::{backtrace::Backtrace, time::Duration};
 
 use base64::{Engine as _, engine::general_purpose::STANDARD_NO_PAD};
 use buffa::MessageName;
+use buffa_types::google::protobuf::Any;
+use connectrpc::{ConnectError, ErrorCode, ErrorDetail};
 use connectrpc_types::google::rpc::{
     BadRequest, DebugInfo, ErrorInfo, RequestInfo, ResourceInfo, RetryInfo, Status,
     bad_request::FieldViolation,
 };
-use buffa_types::google::protobuf::Any;
-use connectrpc::{ConnectError, ErrorCode, ErrorDetail};
 
 use crate::{FieldError, ResourceName};
 

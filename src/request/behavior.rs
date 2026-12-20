@@ -45,12 +45,12 @@
 //! protovalidate-buffa and uuid.
 
 use buffa::{Message as _, MessageName as _};
-use connectrpc_types::google::rpc::{BadRequest, bad_request::FieldViolation};
 use connectrpc::interceptor::{StreamRequest, StreamResponse, UnaryRequest, UnaryResponse};
 use connectrpc::{
     ConnectError, ErrorCode, ErrorDetail, Interceptor, JsonDeserialize, JsonSerialize, Next,
     NextStream, Payload, PayloadStream, RequestContext, SpecOrigin,
 };
+use connectrpc_types::google::rpc::{BadRequest, bad_request::FieldViolation};
 use futures_util::StreamExt as _;
 use protovalidate_buffa::{
     FieldPath as ViolationPath, FieldPathElement, FieldType as ViolationType, Subscript, Validate,
