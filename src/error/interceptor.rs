@@ -7,7 +7,7 @@
 use std::sync::Arc;
 
 use buffa::MessageName as _;
-use buffa_protos::google::rpc::{DebugInfo, ErrorInfo};
+use connectrpc_types::google::rpc::{DebugInfo, ErrorInfo};
 use connectrpc::interceptor::{UnaryRequest, UnaryResponse};
 use connectrpc::{ConnectError, Interceptor, Next, RequestContext, SpecOrigin};
 
@@ -175,7 +175,7 @@ mod tests {
     use crate::error::{ConnectErrorExt as _, debug_info, error_info, resource_info, status};
     use base64::{Engine as _, engine::general_purpose::STANDARD_NO_PAD};
     use buffa::Message as _;
-    use buffa_protos::google::rpc::{DebugInfo, ErrorInfo, RequestInfo};
+    use connectrpc_types::google::rpc::{DebugInfo, ErrorInfo, RequestInfo};
     use buffa_types::google::protobuf::Empty;
     use bytes::Bytes;
     use connectrpc::handler::handler_fn;

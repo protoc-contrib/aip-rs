@@ -45,7 +45,7 @@
 //! protovalidate-buffa and uuid.
 
 use buffa::{Message as _, MessageName as _};
-use buffa_protos::google::rpc::{BadRequest, bad_request::FieldViolation};
+use connectrpc_types::google::rpc::{BadRequest, bad_request::FieldViolation};
 use connectrpc::interceptor::{StreamRequest, StreamResponse, UnaryRequest, UnaryResponse};
 use connectrpc::{
     ConnectError, ErrorCode, ErrorDetail, Interceptor, JsonDeserialize, JsonSerialize, Next,

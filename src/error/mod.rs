@@ -41,7 +41,7 @@ use std::{backtrace::Backtrace, time::Duration};
 
 use base64::{Engine as _, engine::general_purpose::STANDARD_NO_PAD};
 use buffa::MessageName;
-use buffa_protos::google::rpc::{
+use connectrpc_types::google::rpc::{
     BadRequest, DebugInfo, ErrorInfo, RequestInfo, ResourceInfo, RetryInfo, Status,
     bad_request::FieldViolation,
 };
